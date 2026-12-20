@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>写给瑜恩的圣诞情书</title>
+<meta property="og:title" content="写给瑜恩的圣诞情书">
+<meta property="og:description" content="有一封会害羞的信，正在等你拆开。">
+<meta name="theme-color" content="#fff1f6">
+
+<style>
+*{box-sizing:border-box}
+body{margin:0;background-color:#173e34;background-image:linear-gradient(90deg,#ffffff06 50%,transparent 50%),linear-gradient(#ffffff06 50%,transparent 50%);background-size:42px 42px;color:#203e34;font:16px/1.65 "PingFang SC","Microsoft YaHei",sans-serif;text-align:center;padding:24px 12px 48px}
+main{width:min(100%,490px);margin:auto}
+header,footer{color:#ffdfaf;font:bold 11px/2 monospace;letter-spacing:2px;margin:0 0 16px}
+article,details{background:#fff6df;border-radius:20px;box-shadow:0 12px 24px #09271d44;position:relative;overflow:hidden}
+article:before,article:after{content:"";display:block;height:11px;background:repeating-linear-gradient(120deg,#bc4033 0 12px,#fff6df 12px 20px,#25654d 20px 32px,#fff6df 32px 40px)}
+section,details{padding:22px clamp(16px,5vw,32px)}
+section+section,nav{border-top:2px dashed #ceba97}
+h1,h2,p{margin:8px 0 14px}
+h1,h2{font-family:Georgia,"Songti SC",serif;line-height:1.25}
+h1{font-size:clamp(31px,8vw,42px);color:#aa3328}
+h2{font-size:24px}
+small,.label{font-size:12px;font-weight:bold;letter-spacing:1.5px;color:#8c4836}
+strong{color:#ab3829}
+button,a,summary{font:inherit;cursor:pointer;touch-action:manipulation}
+button,a{display:inline-block;border:1px solid #c3b898;background:#fffdf2;color:#214639;border-radius:14px;padding:11px 14px;margin:5px 0;min-height:46px;text-decoration:none;width:100%;font-weight:bold}
+button:hover,a:hover{border-color:#247655}
+button:active{transform:translateY(2px)}
+.main,[aria-pressed=true]{background:#a63427;color:#fff9e7;border-color:transparent;box-shadow:0 3px #76291e}
+.green{background:#1d5441;color:white;border:0}
+#lid{background:none;border:0;padding:0;width:min(100%,300px);display:block;margin:0 auto}
+svg{display:block;width:100%;overflow:visible}
+#dome{transform-origin:150px 120px;animation:wobble 3s infinite}
+@keyframes wobble{45%,65%{transform:rotate(0)}50%{transform:rotate(-4deg)}60%{transform:rotate(4deg)}}
+.open #dome{animation:none;transform:translate(45px,-100px) rotate(20deg);opacity:0;transition:.55s}
+#stamp{display:inline-block;color:#ac3429;border:3px double;padding:2px 12px;transform:rotate(-5deg);font-weight:bold;letter-spacing:3px}
+.place{font:bold clamp(27px,7vw,36px) Georgia,serif;letter-spacing:-1px;margin:15px 0 2px}
+.panel{background:#f6e8c9;padding:16px;border-radius:14px;margin:12px 0;white-space:pre-line}
+output{display:block;color:#9f3629;font-weight:bold;margin:8px 0}
+input{accent-color:#a63427;width:92%;height:28px}
+nav{padding:12px 16px 16px;display:flex;gap:8px}
+nav button{font-size:14px;padding:8px}
+details{margin-top:16px;text-align:center}
+summary{font-weight:bold}
+footer{margin-top:18px;letter-spacing:1px}
+textarea{width:100%;height:120px;padding:8px;font:inherit}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){#dome,.open #dome{animation:none;transition:none}}
+body{background:#eeecff radial-gradient(#cfc9ea 1px,transparent 1px) 0 0/18px 18px;color:#202039;padding-top:14px}
+header,footer,small,.label{color:#56499b}
+article,details{background:#fffefa;border:1.6px solid #242343;box-shadow:0 5px #282745}
+article:before,article:after{display:none}
+.panel{background:#f3efff}
+h1,h2,.place,strong,output{color:#23223e}
+#intro{padding-top:10px}
+#bot{display:block;width:150px;margin:0 auto;border:0;background:none;padding:0}
+#float{animation:bob 3s ease-in-out infinite}
+#eyes{transform-origin:90px 76px;animation:blink 4s infinite}
+@keyframes blink{0%,92%,97%,100%{transform:scaleY(1)}95%{transform:scaleY(.06)}}
+@keyframes bob{50%{transform:translateY(-5px)}}
+#lines{margin:16px 0;text-align:left}
+.bubble{padding:10px 14px;border-radius:16px 16px 16px 3px;background:#f0eff7;width:fit-content;max-width:92%;margin:8px 0;animation:pop .3s ease-out}
+.mine{margin-left:auto;border-radius:16px 16px 3px 16px;background:#4234d2;color:white}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}}
+#ask h1,#next h1{font:bold clamp(25px,6.8vw,33px)/1.4 "Microsoft YaHei",sans-serif;letter-spacing:-1px;margin:20px 0 6px}
+#ask span,#next span{color:#ce2867}
+#pair{display:flex;align-items:center;gap:10px}
+#ok{width:auto;flex:1;font-size:21px;transition:.3s}
+#think{width:auto}
+button,a{border-color:#cac6ed;color:#393174;background:white}
+.main,.green,[aria-pressed=true]{background:#4234d2;color:white;box-shadow:0 3px #211979}
+#skip{font-size:14px;border:none;background:none;color:#635d79}
+#next button{animation:pop .3s}
+#next{padding-bottom:8px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+#date{display:flex;flex-direction:column;border:none;padding-top:8px}
+#date #robot{order:-3}#date #bot{width:100px}
+.when{order:-2;font-size:13px;font-weight:bold;margin-top:8px;color:#644490}
+#lines{order:-1}#next{order:2}#message{white-space:pre-line;text-align:left}
+#next button:not(:first-child){background:white;color:#393174;border:1px solid #c6c0df;box-shadow:none}
+#next #food+button{background:#4234d2;color:white}
+#robot:focus{outline:0}
+
+#pair button{flex:1;width:50%;font-size:19px}
+.yay{background:radial-gradient(ellipse at top,#ffe0ef,transparent 65%),linear-gradient(#fffcfb,#eeeaff)}
+.yay #lines{text-align:center;font-size:clamp(22px,6vw,30px);font-weight:bold;line-height:1.5}
+.yay strong,.yay em{display:inline-block;color:#cb2664;font:bold italic clamp(26px,7vw,35px) Georgia,serif}
+.yay strong{font-size:clamp(14px,4vw,19px)}
+@media(prefers-reduced-motion:no-preference){
+.yay #bot{animation:dance .65s ease-in-out infinite alternate}
+.yay #lines{animation:pop .45s ease-out}
+.yay em{animation:dance .5s ease-in-out infinite alternate}
+@keyframes dance{from{transform:rotate(-6deg)}to{transform:translateY(-9px) rotate(6deg) scale(1.06)}}}
+body{background:radial-gradient(ellipse at top left,#ffe1eb,transparent 70%),linear-gradient(145deg,#f9edf7,#e4e5ff);min-height:100vh}
+article{border-color:#bda8cc;box-shadow:0 14px 50px #48245920,0 4px #d3beda}
+.bubble:not(.mine){background:#f6edf8}
+#letter{padding:0;border:0;background:#fffaf4}
+#bay{position:relative;background:#191744}
+#bay div{position:absolute;bottom:4%;width:100%;color:#fff5d5;font:bold 11px/1.5 monospace;letter-spacing:2px}
+#paper{padding:20px 8% 4px;text-align:left;line-height:1.95;color:#4d3445;font-family:"Songti SC","SimSun",serif}
+#paper h2,#paper strong,.sign{color:#ab385b}
+#paper h2{font-size:25px;margin:22px 0 10px}
+.sign{text-align:right;font-weight:bold}
+#surprise{border-radius:12px;padding:12px 16px;font:600 14px/1.7 system-ui;color:#522f4d}
+.plans,#play{padding:18px 7%;border-top:1px dashed #cfadba}
+#chosen{color:#a34368;margin:6px}
+#next.gifts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+#next.gifts button{color:#4b2f52;border:0;border-radius:16px;box-shadow:0 4px #68396224;padding:18px 0 12px}
+#next.gifts button:before{content:"🎁";display:block;font-size:32px}
+#next.gifts button:nth-child(1){background:#ffd5e3}
+#next.gifts button:nth-child(2){background:#b9f3ed}
+#next.gifts button:nth-child(3){background:#ffe29a}
+#rays path{transform-origin:210px 155px;mix-blend-mode:screen}
+@media(prefers-reduced-motion:no-preference){
+#rays path{animation:sweep 4s ease-in-out infinite alternate}
+#stars circle{animation:glint 2s ease-in-out infinite alternate}
+#water path{animation:wave 2.3s ease-in-out infinite alternate}
+#letter{animation:unfold .8s ease-out}
+#next.gifts button:before{animation:dance 1s infinite alternate}
+@keyframes sweep{from{transform:rotate(-12deg);opacity:.18}to{transform:rotate(12deg);opacity:.64}}
+@keyframes wave{to{transform:translateX(9px);opacity:.12}}
+@keyframes glint{to{opacity:.23}}
+@keyframes unfold{from{opacity:.2;transform:translateY(30px)}}
+}
+
+#pair.chase{height:246px;position:relative;display:grid;grid-template-columns:100%;place-items:center;background:radial-gradient(#dabfe959 1px,transparent 1px) 0 0/14px 14px;border-radius:20px}
+#pair.chase button{margin:0;padding:0;line-height:1.2;white-space:nowrap}
+#pair.chase #think{position:absolute;width:102px;height:46px;font-size:16px;box-shadow:0 3px #4e326825}
+#pair.chase #ok{border-radius:24px;background:linear-gradient(115deg,#5939d9,#c33080);box-shadow:0 4px #652468,0 6px 14px #ec46892e;transition:width .25s,height .25s,font-size .25s}
+#intro:not(.yay):has(.chase) #lines{min-height:74px;margin:6px 0}
+#intro:not(.yay):has(.chase) #bot{width:112px}
+@media(prefers-reduced-motion:reduce){#pair.chase #ok{transition:none}}
+header{display:flex;align-items:center;justify-content:space-between;letter-spacing:1px;font:600 15px system-ui;padding:0 3px;margin-bottom:10px}
+#music{font-size:12px;width:auto;background:#ffffff99;border-radius:40px;padding:7px 11px;min-height:38px}
+#secret,#wish{font-size:13px;color:#995174;line-height:1.6;margin:6px auto 0}
+#lights{margin:14px 0 0;width:auto;border-radius:40px;background:#30265b;color:#fff1c8;padding:10px 24px}
+#bay{transition:filter .7s}
+#next.gifts button:hover{transform:translateY(-4px)}
+@media(max-width:360px){header{font-size:13px}}
+</style></head>
+<body><main>
+<header>写给瑜恩的圣诞情书 <button id="music">♫ 开启音效</button></header>
+<article>
+<section id="intro"><div id="robot" tabindex="-1"><button id="bot" aria-label="戳戳小机器人">
+<svg viewBox="0 0 180 150" aria-hidden="true">
+<ellipse cx="90" cy="138" rx="46" ry="6" fill="#25255a22"/>
+<g id="float" stroke="#191935" stroke-width="3">
+<path d="M90 44V19"/><path fill="#ff729f" d="M90 26Q66 11 80 6Q86 4 90 11Q94 4 100 6Q114 11 90 26Z"/>
+<circle cx="31" cy="81" r="13" fill="#ffbf53"/><circle cx="149" cy="81" r="13" fill="#ffbf53"/>
+<rect x="29" y="33" width="122" height="94" rx="44" fill="#aaa1ff"/>
+<rect x="37" y="36" width="106" height="84" rx="38" fill="#fffcf1" stroke="none"/>
+<rect x="42" y="48" width="96" height="65" rx="30" fill="#191935"/>
+<g stroke="none" fill="#ffc363" id="eyes"><rect x="64" y="64" width="13" height="25" rx="7"/><rect x="103" y="64" width="13" height="25" rx="7"/></g>
+<path id="smile" d="M82 91Q90 100 98 91" fill="none" stroke="#fff" stroke-linecap="round"/>
+<path d="M55 91h10m50 0h10" stroke="#ff87ae" stroke-width="5" stroke-linecap="round"/>
+<text id="mood" x="90" y="85" text-anchor="middle" font-size="28" fill="#ff799f" stroke="none"></text>
+</g><path fill="#f7b832" d="M14 23l4 11 10 4-10 4-4 11-4-11-10-4 10-4M160 8l3 8 9 3-9 3-3 8-3-8-9-3 9-3"/>
+</svg></button>
+<small>小满 · 恋爱使者</small><div id="secret" aria-live="polite">轻轻戳我三下，有人藏不住秘密啦 ♡</div>
+</div><div id="lines" aria-live="polite"></div>
+<div id="ask" hidden>
+<p class="when">明晚六点　·　Hobbit Austin</p>
+<div id="pair"><button id="ok" class="main">好呀</button><button id="think">不要</button></div>
+</div>
+<div id="next" hidden></div>
+</section>
+
+<section id="date" hidden>
+<div class="when">明晚六点　·　Hobbit Austin</div>
+</section>
+<section id="letter" hidden>
+<div id="bay" aria-label="滨海湾夜景与灯光秀" role="img">
+<svg viewBox="0 0 420 207" aria-hidden="true">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#191744"/><stop offset=".72" stop-color="#7453a6"/><stop offset="1" stop-color="#f99bad"/></linearGradient>
+<linearGradient id="sea" x2="0" y2="1"><stop stop-color="#514484"/><stop offset="1" stop-color="#171936"/></linearGradient>
+<pattern id="win" width="9" height="12" patternUnits="userSpaceOnUse"><path d="M2 3h4M2 7h2" stroke="#ffddab" opacity=".63"/></pattern>
+<g id="tower"><path d="M0 0H28L35 74H-5Z" fill="#212048"/><path d="M3 3H24L31 74H0Z" fill="url(#win)"/></g>
+</defs>
+<rect width="420" height="160" fill="url(#sky)"/>
+<path d="M55 19a20 20 0 1 0 20 28A23 23 0 0 1 55 19" fill="#ffe6ad"/>
+<g id="stars" fill="#ffedc3"></g>
+<g fill="#312956"><path d="M0 155V95H20V73H39V123H51V109H70V131H92V98H111V135H134V155ZM326 155V138H356V115H372V133H390V81H405V98H420V155Z"/></g>
+<g transform="translate(156 80)"><use href="#tower"/><use href="#tower" x="58"/><use href="#tower" x="116"/>
+<path d="M-22 -6 Q68 -17 176 -10 Q170 2 140 2H-6Z" fill="#26204e" stroke="#ffcb9a" stroke-width="2"/></g>
+<path d="M0 151H420V161H0Z" fill="#211c43"/>
+<g id="rays"></g>
+<path d="M0 154H420" stroke="#ffcb9a" stroke-dasharray="4 3" stroke-width="3"/>
+<rect y="157" width="420" height="50" fill="url(#sea)"/>
+<g id="water"></g>
+</svg>
+<div>MARINA BAY　✦　再一起去吧</div>
+</div>
+<button id="lights">✦ 点亮我们的滨海湾</button><div id="wish" aria-live="polite"></div><div id="paper">
+<div id="surprise"></div>
+<h2 tabindex="-1" id="dear">宝贝瑜恩，</h2>
+<p>虽然今年我们没办法在圣诞节当天一起庆祝，可我觉得，只要我们的心在一起，心里都惦记着对方，哪怕是最普通的一天，我们也能过得很幸福。🤍</p>
+<p>今年许圣诞愿望的时候，我想的是，希望以后还有很多很多个圣诞节，都能跟你一起过。</p>
+<p>还有，最重要的是……<br><strong>我们一定要再去 SG！！！🇸🇬</strong></p>
+<p>想再跟你一起看灯光秀，再去吹吹 Marina Bay 的海风。下次灯光亮起来的时候，我想先转过头看看你，再看夜景。</p>
+<p>也想跟你一起解锁更多没去过的地方。以后地图上每多一个我们去过的地方，就又多了一个可以跟你说“还记得那天吗”的故事。💞</p>
+<p class="sign">圣诞快乐，我的宝贝。🎄<br>明晚见，想你了。♡</p>
+</div>
+<div class="plans">
+<b>明晚六点 · Hobbit Austin</b>
+<div id="chosen"></div>
+<a href="https://www.google.com/maps/search/?api=1&amp;query=Hobbit%20Austin%20Johor%20Bahru" target="_blank" rel="noopener">📍 帮我找餐厅 ↗</a>
+<button id="challenge" class="main" aria-expanded="false" aria-controls="play">🍴 餐桌挑战</button>
+</div>
+<div id="play" hidden><div class="bubble" id="card" aria-live="polite">第一回合，由比较饿的人先抽。</div>
+<button id="draw" class="green">抽一张任务卡</button>
+<button id="done" hidden>完成打卡 ✓</button>
+<output id="score"></output>
+<button id="undo" hidden>撤销上次打卡</button>
+<p id="bonus" hidden>🎄 解锁一张「再走一会儿」券<br>吃饱了要不要牵着手，绕远一点回去？</p>
+</div></section></article></main>
+<script>
+const $=id=>document.getElementById(id)
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches
+let step=0,taps=0
+function say(text,mine=false){
+ const b=document.createElement('div');b.className='bubble'+(mine?' mine':'');b.textContent=text;$('lines').append(b)
+ while($('lines').children.length>3)$('lines').firstChild.remove()
+}
+function face(icon=''){
+ $('eyes').style.display=icon?'none':''
+ $('mood').textContent=icon
+ $('smile').setAttribute('d',icon==='🥺'?'M83 99Q90 91 97 99':'M82 91Q90 100 98 91')
+}
+function action(label,fn){
+ const b=document.createElement('button');b.textContent=label;b.className='main';b.onclick=fn;$('next').append(b)
+}
+function party(){
+ if(reduced)return
+ for(let i=0;i<54;i++){
+ const e=document.createElement('b')
+ e.textContent=['♥','✦','●','❄'][i%4]
+ e.style.cssText='pointer-events:none;position:fixed;top:-40px;z-index:8;left:'+Math.random()*97+'%;font-size:'+(13+Math.random()*20)+'px;color:'+['#ed467c','#ffa727','#5e51fb','#42b980'][i%4]
+ document.body.append(e)
+ e.animate([{transform:'translateY(0)'},{transform:'translateY(112vh) rotate(490deg)'}],{duration:1500+Math.random()*1700,delay:Math.random()*500}).onfinish=()=>e.remove()
+ }
+}
+function opening(){
+ if(step===0)say('瑜恩小姐你好，我是他派来的恋爱使者👋💌')
+ if(step===1){say('他想问问你，明晚六点能否赏脸，跟他一起出门用餐呀？🌹');$('ask').hidden=false}
+ step++
+}
+opening();setTimeout(()=>{if(step===1)opening()},reduced?5:900)
+let tapsCount=0,scene=0,ctx
+const secrets=['嘘，他在练习见到你时怎么笑。🤭','练了三次，最后一次笑得像只海豹。🦭','好啦，我招了！他只是很想你。💗']
+function tune(notes){
+ if(!ctx)return
+ notes.forEach((hz,i)=>{
+ const t=ctx.currentTime+i*.125,o=ctx.createOscillator(),g=ctx.createGain()
+ o.frequency.value=hz;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.045,t+.018);g.gain.exponentialRampToValueAtTime(.0001,t+.52)
+ o.connect(g);g.connect(ctx.destination);o.start(t);o.stop(t+.55)
+ })
+}
+$('music').onclick=()=>{
+ if(ctx){ctx.close();ctx=null;$('music').textContent='♫ 开启音效';return}
+ try{ctx=new AudioContext();ctx.resume();$('music').textContent='♫ 关闭音效';tune([523,659,784,1047])}catch{$('music').hidden=true}
+}
+function fire(x,y,heart){
+ if(reduced||!document.body.animate)return
+ for(let i=0;i<40;i++){
+ const a=i*Math.PI/20,r=heart?5:45+Math.random()*48
+ const dx=heart?80*Math.sin(a)**3:r*Math.cos(a),dy=heart?-5*(13*Math.cos(a)-5*Math.cos(2*a)-2*Math.cos(3*a)-Math.cos(4*a)):r*Math.sin(a)
+ const p=document.createElement('span')
+ p.style.cssText='position:fixed;pointer-events:none;z-index:40;left:'+x+'px;top:'+y+'px;width:5px;height:5px;border-radius:100%;background:currentColor;box-shadow:0 0 7px currentColor;color:'+['#ff82b1','#ffec8c','#99faff','#fff'][i%4]
+ document.body.append(p)
+ p.animate([{transform:'scale(.2)'},{transform:'translate('+dx+'px,'+dy+'px)',offset:.52},{transform:'translate('+dx+'px,'+(dy+18)+'px)',opacity:0}],{duration:1350,easing:'ease-out'}).onfinish=()=>p.remove()
+ }
+}
+$('bot').onclick=()=>{
+ if(step===1)opening()
+ tapsCount++
+ const i=(tapsCount-1)%3
+ $('secret').textContent=secrets[i]
+ face(['😳','😆','♥ ♥'][i]);tune([523,659,784].slice(0,i+1))
+ if(i===2||$('intro').classList.contains('yay')){const r=$('bot').getBoundingClientRect();fire(r.left+r.width/2,r.top+r.height*.5,true)}
+}
+$('lights').onclick=()=>{
+ const i=scene++%3
+ $('wish').textContent=['第一束光，送给那晚一起吹海风的我们。','第二束光，预订下次一起看夜景的位置。','最后这颗心，送给身边的你。♡'][i]
+ $('bay').style.filter='hue-rotate('+[25,-32,0][i]+'deg)'
+ const r=$('bay').getBoundingClientRect()
+ fire(r.left+r.width*[.28,.72,.5][i],r.top+r.height*.46,i===2)
+ tune([[523,659,784],[587,740,880],[659,784,988,1047]][i])
+ $('lights').textContent=['再点亮一束 ✦','点亮最后一颗心 ♡','重播我们的灯光秀 ✦'][i]
+}
+function reset(){ $('next').replaceChildren();$('next').hidden=false;$('ask').hidden=true }
+function reply(label,fn){action(label,()=>{reset();say(label,true);fn()})}
+let tries=0,meal=''
+const jokes=[
+ ['😳','咦？它刚刚明明在这儿的！','💨'],
+ ['🥺','你点的是“不要”，怎么“好呀”长大了？','🙈'],
+ ['😎','它以为歪着站，你就认不出它了。','🥸'],
+ ['😵','申请暂停！小满的眼睛要跟不上了。','🌀'],
+ ['🤭','偷偷告诉你，“好呀”刚吃了两碗饭。','🍚'],
+ ['😱','再长下去，他得给按钮也订个座位。','🪑'],
+ ['😆','抓到啦！送你一颗爱心，放它再跑一圈。','💗'],
+ ['🫣','嘘，它正在假装自己是一颗土豆。','🥔']
+]
+let previous=.95
+function leap(n){
+ const scale=1-Math.pow(.78,n)
+ const x=previous>.5?Math.random()*.38:.62+Math.random()*.38
+ previous=x
+ return {x,top:[0,1,1,0,1,0,0,1][(n-1)%8],angle:(n%2?1:-1)*(4+Math.random()*7),width:51+48*scale,height:54+48*scale,font:19+24*scale}
+}
+$('think').onclick=()=>{
+ tune([440,330,220]);const p=leap(++tries),pair=$('pair'),no=$('think'),yes=$('ok')
+ const [icon,line,badge]=jokes[(tries-1)%jokes.length]
+ face(icon)
+ if(tries===1){pair.classList.add('chase')}
+ $('lines').replaceChildren();say(line)
+ no.textContent='不要 '+badge
+ no.setAttribute('aria-label','不要')
+ Object.assign(yes.style,{width:p.width+'%',height:p.height+'px',fontSize:p.font+'px'})
+ Object.assign(no.style,{left:'calc('+p.x*100+'% - '+(p.x*112-5)+'px)',top:p.top?'191px':'9px',transform:'rotate('+p.angle+'deg)',borderRadius:['28px','10px 25px','18px','25px 8px'][tries%4],background:['#fff1c7','#e0fbf7','#ffe2ef','#e8e6ff'][tries%4]})
+ if(!reduced&&no.animate){
+ no.getAnimations().forEach(a=>a.cancel())
+ no.animate([{opacity:0,scale:'.55',rotate:'-28deg'},{opacity:1,scale:'1',rotate:'0deg',offset:.7},{scale:'1',rotate:'0deg'}],{duration:330,easing:'ease-out'})
+ $('robot').animate([{transform:'rotate(0)'},{transform:'rotate(-6deg)'},{transform:'rotate(5deg)'},{transform:'rotate(0)'}],{duration:400})
+ }
+ pair.scrollIntoView({block:'nearest'})
+}
+function burst(){
+ if(reduced||!document.body.animate)return
+ for(let i=0;i<28;i++){
+ const dot=document.createElement('i'),angle=i*Math.PI/14,r=70+Math.random()*110
+ dot.textContent=i%2?'✦':'♥'
+ dot.style.cssText='position:fixed;pointer-events:none;z-index:20;left:50%;top:32%;font-style:normal;color:'+['#ff4380','#ffb51b','#885aff'][i%3]
+ document.body.append(dot)
+ dot.animate([{transform:'scale(.3)'},{transform:'translate('+Math.cos(angle)*r+'px,'+Math.sin(angle)*r+'px) scale(1.6)',opacity:0}],{duration:1050,easing:'ease-out'}).onfinish=()=>dot.remove()
+ }
+}
+$('ok').onclick=()=>{
+ reset();$('lines').replaceChildren();face('♥ ♥');$('intro').classList.add('yay')
+ tune([523,659,784,1047,988,1047]);const big=document.createElement('div')
+ big.innerHTML='<strong>Yeahhhhhh！！！！！！！！！！</strong><br>女神答应跟我一起<br>庆祝圣诞节了<br><em>wuhooo</em>'
+ $('lines').append(big)
+ action('他还有什么想说的？ ♡',dress)
+ if(document.body.animate)party()
+ burst();setTimeout(()=>{if(!$('intro').hidden)burst()},850)
+}
+function dress(){
+ reset();$('intro').hidden=true;$('date').hidden=false;$('date').prepend($('robot'),$('lines'),$('next'))
+ $('lines').replaceChildren();face();window.scrollTo(0,0)
+ say('他说，明晚一定打扮得帅帅气气的来跟你约会，绝对不让你丢脸！')
+ say('瑜恩小姐，期待吗？😎🌹')
+ reply('期待',()=>result('我也期待见到漂亮的你 🥰',true))
+ reply('不期待',()=>{
+ face('🥺');say('他好伤心，呜呜呜 🥺');say('真的一点都不期待吗？')
+ reply('期待',()=>result('太好了！就知道你不嫌弃我 🥹💕',true))
+ reply('不期待',()=>result('好吧，那就期待我们的晚餐吧 🍽️',false))
+ })
+}
+function result(line,happy){
+ face(happy?'♥ ♥':'🥹');say(line);action('那我们去吃什么呀？',food)
+ if(happy)burst()
+}
+function food(){
+ reset();face();$('lines').replaceChildren()
+ say('明晚六点，Hobbit Austin 见！🌙')
+ say('里面有好几家餐厅，你想吃哪一家呀？')
+ for(const item of ['老邬蚝宅','西餐','肉骨茶','烧烤'])reply(item,()=>{
+ meal=item;say('好呀，就吃'+meal+'！😋');say('我还准备了 3 份小惊喜给你，选一个你最喜欢的颜色吧 ♡')
+ const gifts=['双人合照券 · 这次换我主动说，靠近一点，我们拍张照吧。','回程点歌券 · 你选歌，我保证只跟唱副歌。','甜点优先券 · 第一口和最后一口都给你。']
+ const offset=Math.floor(Math.random()*3)
+ $('next').classList.add('gifts')
+ ;['粉色','青色','金色'].forEach((color,i)=>action(color,()=>{
+ tune([659,784,1047]);$('date').hidden=true;$('letter').hidden=false
+ $('chosen').textContent='我们一起吃'+meal+' ♡'
+ $('surprise').textContent='🎁 '+color+'礼盒 · '+gifts[(i+offset)%3]
+ $('surprise').style.background=['#ffe2eb','#d1f7f0','#ffedc0'][i]
+ $('dear').focus({preventScroll:true});window.scrollTo(0,0);burst()
+ }))
+ })
+}
+function paint(group,shape,attrs){
+ const e=document.createElementNS('http://www.w3.org/2000/svg',shape)
+ for(const k in attrs)e.setAttribute(k,attrs[k])
+ e.style.animationDelay=(-Math.random()*5)+'s';$(group).append(e)
+}
+for(let i=0;i<60;i++)paint('stars','circle',{cx:Math.random()*420,cy:Math.random()*68,r:Math.random()*1.2+.35})
+const lights=['#ff96d4','#8efafa','#ffc885','#c2adff']
+for(let i=0;i<7;i++)paint('rays','path',{d:'M210 155 L'+(65+i*48)+' 46 l18 0Z',fill:lights[i%4],opacity:.32})
+for(let i=0;i<65;i++)paint('water','path',{d:'M'+Math.random()*410+' '+(158+Math.random()*29)+'h'+(Math.random()*16+2),stroke:lights[i%4],opacity:.75})
+$('challenge').onclick=()=>{
+ const show=$('play').hidden;$('play').hidden=!show
+ $('challenge').setAttribute('aria-expanded',String(show))
+ $('challenge').textContent=show?'收起餐桌挑战 ↑':'🍴 餐桌挑战'
+ if(show)$('play').scrollIntoView({block:'nearest',behavior:reduced?'auto':'smooth'})
+}
+const tasks=['把今天第一次看到对方时心里想的那句话说出来。','倒数三秒，同时摆一个表情。一样的话就拍下来！','各自挑一道猜对方会喜欢的菜，一起揭晓。','轮流用三个动作演一道菜，让对方猜。','拍一张合照，一个人看镜头，另一个人看喜欢的人。','给对方挑一首适合今晚回程听的歌。','对视十秒，先笑的人负责给今晚的合照想文案。','假装是美食博主，一本正经地介绍桌上的白开水。','用手拼一颗爱心，拍一张只有你们看得懂的圣诞照。','悄悄想一个下次想一起去的地方，数到三一起说。','用三个词夸夸对方，不能重复对方刚用过的词。','一人一句，给今晚的约会起个甜得有点过分的电影名。']
+let log=[],current=-1
+const key='hobbit-dinner-sweet'
+try{const data=JSON.parse(localStorage.getItem(key));if(Array.isArray(data))log=[...new Set(data.filter(n=>Number.isInteger(n)&&tasks[n]))]}catch{}
+function render(){
+ const n=log.length
+ $('score').textContent='打卡 '+n+' / 12 · '+(n<3?'再完成 '+(3-n)+' 项有惊喜':'已解锁奖励')
+ $('bonus').hidden=n<3;$('undo').hidden=!n;$('done').hidden=current<0
+ $('draw').hidden=n===12||(n===11&&current>=0)
+ $('draw').textContent=current<0?'抽一张任务卡':'换一张'
+ $('card').textContent=current>=0?tasks[current]:n===12?'今晚的任务都完成啦，剩下的时间就留给彼此吧 ♡':n?'打卡成功！下一位请抽卡。':'第一回合，由比较饿的人先抽。'
+ try{localStorage.setItem(key,JSON.stringify(log))}catch{$('score').textContent+='（进度仅本次有效）'}
+}
+$('draw').onclick=()=>{
+ const pool=tasks.map((_,i)=>i).filter(i=>!log.includes(i)&&i!==current)
+ if(pool.length)current=pool[Math.floor(Math.random()*pool.length)]
+ render()
+}
+$('done').onclick=()=>{if(current>=0){log.push(current);current=-1;render();if(log.length===3){burst();tune([784,988,1175])}}}
+$('undo').onclick=()=>{if(log.length){current=log.pop();render()}}
+render()
+</script></body></html>
